@@ -10,14 +10,14 @@
     <link rel="stylesheet" href="https://maxcdn.bootstrapcdn.com/bootstrap/4.0.0/css/bootstrap.min.css" integrity="sha384-Gn5384xqQ1aoWXA+058RXPxPg6fy4IWvTNh0E263XmFcJlSAwiGgFAW/dAiS6JXm" crossorigin="anonymous">
 
     <!-- Global site tag (gtag.js) - Google Analytics -->
-	<script async src="https://www.googletagmanager.com/gtag/js?id=G-90GT35QDBZ"></script>
-	<script>
-	  window.dataLayer = window.dataLayer || [];
-	  function gtag(){dataLayer.push(arguments);}
-	  gtag('js', new Date());
+    <script async src="https://www.googletagmanager.com/gtag/js?id=G-90GT35QDBZ"></script>
+    <script>
+      window.dataLayer = window.dataLayer || [];
+      function gtag(){dataLayer.push(arguments);}
+      gtag('js', new Date());
 
-	  gtag('config', 'G-90GT35QDBZ');
-	</script>
+      gtag('config', 'G-90GT35QDBZ');
+    </script>
 
     <title>Julian Mentasti-Meza</title>
     <script src="https://unpkg.com/ionicons@5.2.3/dist/ionicons.js"></script>
@@ -26,37 +26,137 @@
     <style>
         body {
             background-color: #96C8A2;
+            color: #111;
         }
         a {
             color: black;
             font-weight: bold;
         }
+        a:hover {
+            color: #222;
+        }
+        .social-links a {
+            margin: 0 6px;
+        }
+        .experience-section {
+            text-align: left;
+            border-top: 1px solid rgba(0, 0, 0, 0.18);
+            border-bottom: 1px solid rgba(0, 0, 0, 0.18);
+            padding: 1.5rem 0 0.5rem;
+        }
+        .experience-item {
+            margin-bottom: 1.25rem;
+        }
+        .experience-header {
+            display: flex;
+            justify-content: space-between;
+            align-items: baseline;
+            flex-wrap: wrap;
+            gap: 0.25rem;
+        }
+        .experience-dates {
+            font-size: 0.9rem;
+            opacity: 0.75;
+        }
+        .role-list {
+            list-style: none;
+            padding-left: 0;
+            margin: 0.35rem 0 0;
+        }
+        .role-list li {
+            margin-bottom: 0.35rem;
+            font-size: 0.95rem;
+        }
+        .experience-desc {
+            margin: 0.25rem 0 0;
+            font-size: 0.95rem;
+        }
     </style>
 </head>
 <body class="text-center">
 
-<div class="navbar height: 100px">
-</div>
+<div class="container py-5">
+    <div class="row justify-content-center">
+        <div class="col-md-8 col-lg-6">
+            <h1 class="cover-heading mb-4">mentasti.net</h1>
+            <p class="lead">Hello there! I'm Julian Mentasti Meza, welcome to my site. I'm a Vancouver-based Senior Software Engineer at Google.</p>
+            <p class="lead">I work on CloudRDMA within Google's <a href="https://research.google/teams/network-systems/">NetInfra</a> organization, collaborating with teams in Madison, California, and NYC.</p>
 
-<div class="row">
-    <div class="col-sm-3"></div>
-    <div class="col-sm-6">
-        <h1 class="cover-heading mb-4">mentasti.net</h1>
-        <h1 class="lead">Hello there! I'm Julian Mentasti Meza, welcome to my site. I'm a Vancouver based software engineer.</h1>
-        <h1 class="lead">I will be starting at Google's <a href="https://research.google/teams/network-systems/">NetInfra</a> team in Madison, WI as a Software Engineer this upcoming spring.</h1>
-        <div class="row justify-content-center mt-4">
-            <div>
-                <a href="mailto:julian@mentasti.net"><ion-icon size="large" name="mail-outline"></ion-icon></a>
-                <a href="https://github.com/Julian-Mentasti"><ion-icon size="large" name="logo-github"></ion-icon></a>
-                <a href="https://twitter.com/Julian_Mentasti"><ion-icon size="large" name="logo-twitter"></ion-icon></a>
-                <a href="https://www.linkedin.com/in/julian-mentasti-meza-01b4a8149/"><ion-icon size="large" name="logo-linkedin"></ion-icon></a>
+            <div class="row justify-content-center mt-4">
+                <div class="social-links">
+                    <a href="mailto:julian@mentasti.net" aria-label="Email"><ion-icon size="large" name="mail-outline"></ion-icon></a>
+                    <a href="https://github.com/Julian-Mentasti" aria-label="GitHub"><ion-icon size="large" name="logo-github"></ion-icon></a>
+                    <a href="https://twitter.com/Julian_Mentasti" aria-label="Twitter"><ion-icon size="large" name="logo-twitter"></ion-icon></a>
+                    <a href="https://www.linkedin.com/in/julian-mentasti-meza-01b4a8149/" aria-label="LinkedIn"><ion-icon size="large" name="logo-linkedin"></ion-icon></a>
+                </div>
             </div>
+
+            <div class="experience-section mt-4">
+                <h2 class="h5 font-weight-bold text-uppercase mb-3 text-center">Experience</h2>
+
+                <div class="experience-item">
+                    <div class="experience-header">
+                        <strong>Google</strong>
+                        <span class="experience-dates">Jun 2021 – Present</span>
+                    </div>
+                    <ul class="role-list">
+                        <li>
+                            <strong>Senior Software Engineer</strong> <span class="experience-dates">(Oct 2025 – Present)</span> — Working on CloudRDMA with teams in Madison, California, and NYC.
+                        </li>
+                        <li>
+                            <strong>Software Engineer III</strong> <span class="experience-dates">(Apr 2023 – Oct 2025)</span> — Bringing RDMA to the cloud.
+                        </li>
+                        <li>
+                            <strong>Software Engineer II</strong> <span class="experience-dates">(Jun 2021 – Apr 2023)</span> — Network Infrastructure team.
+                        </li>
+                    </ul>
+                </div>
+
+                <div class="experience-item">
+                    <div class="experience-header">
+                        <span><a href="https://www.google.com/intl/en_ca/chrome/">Google Chrome</a> — Software Engineer Intern</span>
+                        <span class="experience-dates">May 2020 – Aug 2020</span>
+                    </div>
+                    <p class="experience-desc">Worked on the Chrome iOS browser (Objective-C and C++), adding the full-page screenshot feature.</p>
+                </div>
+
+                <div class="experience-item">
+                    <div class="experience-header">
+                        <span><a href="https://umbrella.cisco.com/">Cisco Umbrella (OpenDNS)</a> — Software Engineer Intern</span>
+                        <span class="experience-dates">Jan 2020 – May 2020</span>
+                    </div>
+                    <p class="experience-desc">Worked on the Cloud Delivered Firewall team.</p>
+                </div>
+
+                <div class="experience-item">
+                    <div class="experience-header">
+                        <span><a href="https://appneta.com/">AppNeta</a> — Junior Software Developer</span>
+                        <span class="experience-dates">Sep 2019 – Dec 2019</span>
+                    </div>
+                    <p class="experience-desc">Monitoring Point Instrumentation team, improving network performance monitoring solutions.</p>
+                </div>
+
+                <div class="experience-item">
+                    <div class="experience-header">
+                        <span><a href="https://corvum.io">Corvum / CloudPBX</a> — Software Developer Intern</span>
+                        <span class="experience-dates">2018 – 2019</span>
+                    </div>
+                    <p class="experience-desc">Developed microservices, a Go/Stripe payment system, a WebSocket traffic aggregator, and a deployable router monitoring network.</p>
+                </div>
+
+                <div class="experience-item">
+                    <div class="experience-header">
+                        <span><strong>University of British Columbia</strong> — Teaching Assistant</span>
+                        <span class="experience-dates">2018 – 2021</span>
+                    </div>
+                    <p class="experience-desc">Computer Science TA for CPSC 317 (Internet Computing) and CPSC 110 (Computation, Programs, and Programming).</p>
+                </div>
+            </div>
+
+            <p class="lead mt-4">I have also been fortunate enough to be the Co-Captain of <a href="https://www.ubcorbit.com">UBC Orbit</a> (2018 – 2021) where I managed the team while working on two remote sensing CubeSats: ALEASAT and ASPECTU.</p>
+            <p class="lead mt-4">BSc in Computer Science at the <a href="https://www.ubyssey.ca/blog/an-interview-with-the-birb/">University of British Columbia</a> class of <a href="" title="Zoom school leggo">2021.</a></p>
         </div>
-        <h1 class="lead mt-4">Previously I interned at <a href="https://www.google.com/intl/en_ca/chrome/">Google Chrome</a> where I added the full-page screenshot feature to the iOS app, <a href="https://umbrella.cisco.com/">Cisco Umbrella's</a> Cloud Delivered Firewall Team, <a href="https://appneta.com/">AppNeta's</a> Instrumentation and Monitoring Points Team, and <a href="https://corvum.io">Corvum/CloudPBX</a> where I developed several microservices. I was also a Computer Science Teaching Assistant at my university.</h1>
-        <h1 class="lead mt-4">I have also been fortunate enough to be the Co-Captain of <a href="https://www.ubcorbit.com">UBC Orbit</a> for three years where I managed the team while working on two remote sensing CubeSats: ALEASAT and ASPECTU.</h1>
-        <h1 class="lead mt-4">BSc in Computer Science at the <a href="https://www.ubyssey.ca/blog/an-interview-with-the-birb/">University of British Columbia</a> class of <a href="" title="Zoom school leggo">2021.</a></h1>
     </div>
-    <div class="col-sm-3"></div>
 </div>
 
 </body>
